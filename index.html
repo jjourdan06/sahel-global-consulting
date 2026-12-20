@@ -1138,7 +1138,7 @@ body,h1,h2,h3,h4,p,li,a,span,strong,footer,footer *,section *,div *{color:#000 !
     <div class="in">
       <p class="eyebrow">Pour qui ?</p>
       <h1>Pour les décideurs qui veulent y voir clair</h1>
-      <p>Entreprises, investisseurs, institutions : nous accompagnons ceux qui préparent, engagent ou sécurisent une activité dans les pays du Sahel.</p>
+      <p>Entreprises, investisseurs, institutions : nous accompagnons ceux qui préparent, engagent ou sécurisent une activité dans les pays du Sahel.</p><section><div class="wrap"><h2>Un partenaire local pour l'assistance sur place</h2><p>Sur le terrain, nous nous appuyons sur notre partenaire local pour l'assistance sur place : accueil et accompagnement de vos équipes, démarches de visas, organisation des transports et appui logistique au quotidien, afin de sécuriser vos déplacements et vos missions.</p></div></section>
     </div>
   </div>
 
@@ -1403,7 +1403,7 @@ var NEWS_DATA = [
 var NEWS = NEWS_DATA.map(function(n, i){
   return '<a class="news-card" href="#/actualites/'+i+'" aria-label="Lire l\u2019article : '+n.title+'"><span class="date">'+n.date+'</span><h3>'+n.title+'</h3><p>'+n.text+'</p><span class="more">Lire l\u2019article <span aria-hidden="true">→</span></span></a>';
 }).join('');
-document.getElementById('news-grid').innerHTML = NEWS;
+var _ng=document.getElementById('news-grid'); if(_ng) _ng.innerHTML = NEWS;
 
 /* Navigation multipages (prototype) */
 var PAGES = ['accueil','cabinet','christophe','expertises','zones','mauritanie','approche','pour-qui','actualites','article','contact','mentions'];
